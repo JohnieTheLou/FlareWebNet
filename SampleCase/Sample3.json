@@ -1,0 +1,266 @@
+{
+  "format": "FlareWebNet",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "node_1787101619174_789",
+      "type": "Connector",
+      "tag": "Con 1",
+      "calculationStatus": "solved",
+      "x": 1472,
+      "y": 304
+    },
+    {
+      "id": "node_1787101619175_348",
+      "type": "ControlValve",
+      "tag": "FCV 1",
+      "calculationStatus": "solved",
+      "x": 320,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619175_471",
+      "type": "ControlValve",
+      "tag": "BDV 1",
+      "calculationStatus": "solved",
+      "x": 560,
+      "y": 592
+    },
+    {
+      "id": "node_1787101619175_886",
+      "type": "FlowBleed",
+      "tag": "Bleed 1",
+      "calculationStatus": "solved",
+      "rotation": 180,
+      "flipHorizontal": true,
+      "x": 1136,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619175_452",
+      "type": "HorizontalSeparator",
+      "tag": "KO Drum 1",
+      "calculationStatus": "solved",
+      "x": 928,
+      "y": 416
+    },
+    {
+      "id": "node_1787101619176_564",
+      "type": "OrificePlate",
+      "tag": "BDV Line Orifice",
+      "calculationStatus": "solved",
+      "rotation": 270,
+      "x": 720,
+      "y": 544
+    },
+    {
+      "id": "node_1787101619176_746",
+      "type": "Pipe",
+      "tag": "BDV Line 1",
+      "calculationStatus": "solved",
+      "x": 656,
+      "y": 592
+    },
+    {
+      "id": "node_1787101619176_610",
+      "type": "Pipe",
+      "tag": "BDV Line 2",
+      "calculationStatus": "solved",
+      "rotation": 270,
+      "x": 720,
+      "y": 464
+    },
+    {
+      "id": "node_1787101619176_9",
+      "type": "Pipe",
+      "tag": "Header 1",
+      "calculationStatus": "solved",
+      "x": 400,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619176_993",
+      "type": "Pipe",
+      "tag": "Header 2",
+      "calculationStatus": "solved",
+      "x": 608,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619177_382",
+      "type": "Pipe",
+      "tag": "Header 3",
+      "calculationStatus": "solved",
+      "x": 832,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619177_493",
+      "type": "Pipe",
+      "tag": "Header 4",
+      "calculationStatus": "solved",
+      "x": 1040,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619177_822",
+      "type": "Pipe",
+      "tag": "Header 5",
+      "calculationStatus": "solved",
+      "x": 1216,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619177_627",
+      "type": "Pipe",
+      "tag": "Header 6",
+      "calculationStatus": "solved",
+      "x": 1376,
+      "y": 304
+    },
+    {
+      "id": "node_1787101619177_839",
+      "type": "Pipe",
+      "tag": "Stack",
+      "calculationStatus": "solved",
+      "rotation": 270,
+      "x": 1536,
+      "y": 192
+    },
+    {
+      "id": "node_1787101619178_892",
+      "type": "Pipe",
+      "tag": "Subheader 1",
+      "calculationStatus": "solved",
+      "rotation": 90,
+      "x": 496,
+      "y": 272
+    },
+    {
+      "id": "node_1787101619178_423",
+      "type": "Pipe",
+      "tag": "Tailpipe 1",
+      "calculationStatus": "solved",
+      "x": 432,
+      "y": 112
+    },
+    {
+      "id": "node_1787101619178_965",
+      "type": "Pipe",
+      "tag": "Tailpipe 2",
+      "calculationStatus": "solved",
+      "flipHorizontal": true,
+      "x": 592,
+      "y": 176
+    },
+    {
+      "id": "node_1787101619178_426",
+      "type": "Pipe",
+      "tag": "Tailpipe 3",
+      "calculationStatus": "solved",
+      "rotation": 90,
+      "x": 928,
+      "y": 304
+    },
+    {
+      "id": "node_1787101619179_718",
+      "type": "ReliefValve",
+      "tag": "PSV 1",
+      "calculationStatus": "solved",
+      "x": 352,
+      "y": 112
+    },
+    {
+      "id": "node_1787101619179_162",
+      "type": "ReliefValve",
+      "tag": "PSV 2",
+      "calculationStatus": "solved",
+      "flipHorizontal": true,
+      "x": 672,
+      "y": 176
+    },
+    {
+      "id": "node_1787101619179_14",
+      "type": "ReliefValve",
+      "tag": "PSV 3",
+      "calculationStatus": "solved",
+      "x": 864,
+      "y": 240
+    },
+    {
+      "id": "node_1787101619179_865",
+      "type": "Tee",
+      "tag": "Tee 1",
+      "calculationStatus": "solved",
+      "rotation": 270,
+      "flipHorizontal": true,
+      "x": 496,
+      "y": 176
+    },
+    {
+      "id": "node_1787101619180_38",
+      "type": "Tee",
+      "tag": "Tee 2",
+      "calculationStatus": "solved",
+      "rotation": 180,
+      "flipHorizontal": true,
+      "x": 496,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619180_487",
+      "type": "Tee",
+      "tag": "Tee 3",
+      "calculationStatus": "solved",
+      "x": 720,
+      "y": 368
+    },
+    {
+      "id": "node_1787101619180_217",
+      "type": "FlareTip",
+      "tag": "Tip",
+      "calculationStatus": "solved",
+      "x": 1536,
+      "y": 96
+    },
+    {
+      "id": "node_1787101619180_705",
+      "type": "VerticalSeparator",
+      "tag": "KO Drum 2",
+      "calculationStatus": "solved",
+      "x": 1312,
+      "y": 368
+    }
+  ],
+  "connections": [
+    {"from":{"nodeId":"node_1787101619177_627","portIndex":1},"to":{"nodeId":"node_1787101619174_789","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619174_789","portIndex":1},"to":{"nodeId":"node_1787101619177_839","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619175_348","portIndex":0},"to":{"nodeId":"node_1787101619176_9","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619175_471","portIndex":0},"to":{"nodeId":"node_1787101619176_746","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619177_493","portIndex":1},"to":{"nodeId":"node_1787101619175_886","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619175_886","portIndex":1},"to":{"nodeId":"node_1787101619177_822","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619177_382","portIndex":1},"to":{"nodeId":"node_1787101619175_452","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619175_452","portIndex":2},"to":{"nodeId":"node_1787101619177_493","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619178_426","portIndex":1},"to":{"nodeId":"node_1787101619175_452","portIndex":1},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619176_746","portIndex":1},"to":{"nodeId":"node_1787101619176_564","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619176_564","portIndex":1},"to":{"nodeId":"node_1787101619176_610","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619176_610","portIndex":1},"to":{"nodeId":"node_1787101619180_487","portIndex":1},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619176_9","portIndex":1},"to":{"nodeId":"node_1787101619180_38","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619180_38","portIndex":2},"to":{"nodeId":"node_1787101619176_993","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619176_993","portIndex":1},"to":{"nodeId":"node_1787101619180_487","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619180_487","portIndex":2},"to":{"nodeId":"node_1787101619177_382","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619177_822","portIndex":1},"to":{"nodeId":"node_1787101619180_705","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619180_705","portIndex":1},"to":{"nodeId":"node_1787101619177_627","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619177_839","portIndex":1},"to":{"nodeId":"node_1787101619180_217","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619179_865","portIndex":2},"to":{"nodeId":"node_1787101619178_892","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619178_892","portIndex":1},"to":{"nodeId":"node_1787101619180_38","portIndex":1},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619179_718","portIndex":0},"to":{"nodeId":"node_1787101619178_423","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619178_423","portIndex":1},"to":{"nodeId":"node_1787101619179_865","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619179_162","portIndex":0},"to":{"nodeId":"node_1787101619178_965","portIndex":0},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619178_965","portIndex":1},"to":{"nodeId":"node_1787101619179_865","portIndex":1},"colour":"#0284c7","lineWidth":3},
+    {"from":{"nodeId":"node_1787101619179_14","portIndex":0},"to":{"nodeId":"node_1787101619178_426","portIndex":0},"colour":"#0284c7","lineWidth":3}
+  ],
+  "annotations": [],
+  "texts": [],
+  "view": {"scale":1,"panX":0,"panY":0}
+}

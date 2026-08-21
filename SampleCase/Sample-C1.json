@@ -1,0 +1,350 @@
+{
+  "format": "FlareWebNet",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "node_1787101471632_136",
+      "type": "Connector",
+      "tag": "Con 1",
+      "calculationStatus": "solved",
+      "x": 1200,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471633_582",
+      "type": "ControlValve",
+      "tag": "Source 1",
+      "calculationStatus": "solved",
+      "x": 336,
+      "y": 128
+    },
+    {
+      "id": "node_1787101471633_218",
+      "type": "ControlValve",
+      "tag": "Source 2",
+      "calculationStatus": "solved",
+      "x": 336,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471633_777",
+      "type": "ControlValve",
+      "tag": "Source 3",
+      "calculationStatus": "solved",
+      "x": 560,
+      "y": 352
+    },
+    {
+      "id": "node_1787101471633_833",
+      "type": "ControlValve",
+      "tag": "Source 4",
+      "calculationStatus": "solved",
+      "rotation": 90,
+      "flipHorizontal": true,
+      "x": 1008,
+      "y": 416
+    },
+    {
+      "id": "node_1787101471634_346",
+      "type": "Pipe",
+      "tag": "Stack",
+      "calculationStatus": "solved",
+      "rotation": 90,
+      "flipHorizontal": true,
+      "x": 1264,
+      "y": 192
+    },
+    {
+      "id": "node_1787101471634_16",
+      "type": "Pipe",
+      "tag": "Header 3",
+      "calculationStatus": "solved",
+      "x": 1120,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471634_614",
+      "type": "Pipe",
+      "tag": "Header 2",
+      "calculationStatus": "solved",
+      "x": 896,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471634_859",
+      "type": "Pipe",
+      "tag": "Header 1",
+      "calculationStatus": "solved",
+      "x": 672,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471634_875",
+      "type": "Pipe",
+      "tag": "Tailpipe 4",
+      "calculationStatus": "solved",
+      "rotation": 270,
+      "x": 1008,
+      "y": 336
+    },
+    {
+      "id": "node_1787101471635_626",
+      "type": "Pipe",
+      "tag": "Tailpipe 3",
+      "calculationStatus": "solved",
+      "x": 672,
+      "y": 352
+    },
+    {
+      "id": "node_1787101471635_424",
+      "type": "Pipe",
+      "tag": "Tailpipe 2",
+      "calculationStatus": "solved",
+      "x": 448,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471635_323",
+      "type": "Pipe",
+      "tag": "Tailpipe 1",
+      "calculationStatus": "solved",
+      "x": 448,
+      "y": 128
+    },
+    {
+      "id": "node_1787101471635_896",
+      "type": "Tee",
+      "tag": "Tee 1",
+      "calculationStatus": "solved",
+      "rotation": 180,
+      "flipHorizontal": true,
+      "x": 560,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471635_434",
+      "type": "Tee",
+      "tag": "Tee 3",
+      "calculationStatus": "solved",
+      "x": 1008,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471636_753",
+      "type": "Tee",
+      "tag": "Tee 2",
+      "calculationStatus": "solved",
+      "x": 784,
+      "y": 240
+    },
+    {
+      "id": "node_1787101471636_579",
+      "type": "FlareTip",
+      "tag": "Tip",
+      "calculationStatus": "solved",
+      "x": 1264,
+      "y": 96
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "nodeId": "node_1787101471634_16",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471632_136",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471632_136",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471634_346",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471633_582",
+        "portIndex": 0
+      },
+      "to": {
+        "nodeId": "node_1787101471635_323",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471633_218",
+        "portIndex": 0
+      },
+      "to": {
+        "nodeId": "node_1787101471635_424",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471633_777",
+        "portIndex": 0
+      },
+      "to": {
+        "nodeId": "node_1787101471635_626",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471633_833",
+        "portIndex": 0
+      },
+      "to": {
+        "nodeId": "node_1787101471634_875",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471634_346",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471636_579",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471635_434",
+        "portIndex": 2
+      },
+      "to": {
+        "nodeId": "node_1787101471634_16",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471636_753",
+        "portIndex": 2
+      },
+      "to": {
+        "nodeId": "node_1787101471634_614",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471634_614",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471635_434",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471635_896",
+        "portIndex": 2
+      },
+      "to": {
+        "nodeId": "node_1787101471634_859",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471634_859",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471636_753",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471634_875",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471635_434",
+        "portIndex": 1
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471635_626",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471636_753",
+        "portIndex": 1
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471635_424",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471635_896",
+        "portIndex": 0
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    },
+    {
+      "from": {
+        "nodeId": "node_1787101471635_323",
+        "portIndex": 1
+      },
+      "to": {
+        "nodeId": "node_1787101471635_896",
+        "portIndex": 1
+      },
+      "colour": "#0284c7",
+      "lineWidth": 3
+    }
+  ],
+  "annotations": [],
+  "texts": [],
+  "view": {
+    "scale": 1,
+    "panX": 0,
+    "panY": 0
+  }
+}

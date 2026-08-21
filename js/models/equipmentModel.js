@@ -1,0 +1,1 @@
+export function createEquipment({id,type,tag,x,y,properties={}}){return{id,type,tag,x,y,properties}}

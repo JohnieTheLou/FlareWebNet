@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in | FlareWebNet</title>
+  <meta name="description" content="Sign in to the FlareWebNet flare-system engineering workspace.">
+  <meta name="theme-color" content="#a90000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/login.css">
+  <style>
+    #password::-ms-reveal,
+    #password::-ms-clear {
+      display: none;
+    }
+
+    .trial-access {
+      display: grid;
+      gap: 8px;
+      margin-top: -6px;
+    }
+
+    .trial-button {
+      width: 100%;
+      height: 52px;
+      padding: 0 18px;
+      border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--border));
+      border-radius: 11px;
+      color: var(--accent);
+      background: var(--surface-strong);
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+    }
+
+    .trial-button:hover {
+      transform: translateY(-1px);
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: 0 10px 22px color-mix(in srgb, var(--accent) 13%, transparent);
+    }
+
+    .trial-note {
+      margin: 0;
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.72rem;
+      line-height: 1.4;
+    }
+  </style>
+</head>
+<body>
+  <main class="login-shell">
+    <section class="brand-panel" aria-labelledby="brand-title">
+      <div class="brand-grid" aria-hidden="true"></div>
+      <div class="brand-glow brand-glow-one" aria-hidden="true"></div>
+      <div class="brand-glow brand-glow-two" aria-hidden="true"></div>
+
+      <a class="brand-lockup" href="login.html" aria-label="FlareWebNet sign in">
+        <span class="brand-mark">
+          <img src="ImageSource/FlareWebNet_LOGO.png" alt="">
+        </span>
+        <span class="brand-name">FlareWebNet</span>
+      </a>
+
+      <div class="brand-message">
+        <p class="eyebrow">Flare intelligence, connected</p>
+        <h1 id="brand-title">Engineering insight meets customer intelligence.</h1>
+        <p class="brand-copy">
+          Move seamlessly from flare-system studies to customer records, project activity,
+          and engineering collaboration in one secure workspace.
+        </p>
+      </div>
+
+      <div class="network-horizon" aria-hidden="true">
+        <span class="horizon-line line-one"></span>
+        <span class="horizon-line line-two"></span>
+        <span class="horizon-line line-three"></span>
+        <span class="network-node node-one"></span>
+        <span class="network-node node-two"></span>
+        <span class="network-node node-three"></span>
+        <span class="network-node node-four"></span>
+        <span class="network-node node-five"></span>
+      </div>
+
+      <p class="brand-footnote">Flare System Analysis · Web Flowsheet</p>
+    </section>
+
+    <section class="form-panel" aria-labelledby="login-title">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.5"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5 8.5 8.5 0 1 0 20.5 15.2Z"></path>
+        </svg>
+      </button>
+
+      <div class="form-wrap">
+        <div class="mobile-brand">
+          <img src="ImageSource/FlareWebNet_LOGO.png" alt="">
+          <strong>FlareWebNet</strong>
+        </div>
+
+        <header class="form-header">
+          <p class="eyebrow">Welcome back</p>
+          <h2 id="login-title">Sign in to your workspace</h2>
+          <p>Use your FlareWebNet account to continue.</p>
+        </header>
+
+        <form id="login-form" novalidate>
+          <div class="field-group">
+            <label for="email">Work email</label>
+            <div class="input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 6h16v12H4z"></path>
+                <path d="m4 7 8 6 8-6"></path>
+              </svg>
+              <input id="email" name="email" type="email" autocomplete="username"
+                     placeholder="name@company.com" aria-describedby="email-error" required>
+            </div>
+            <p id="email-error" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field-group">
+            <div class="label-row">
+              <label for="password">Password</label>
+              <button id="forgot-password" class="text-button" type="button">Forgot password?</button>
+            </div>
+            <div class="input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="5" y="10" width="14" height="10" rx="2"></rect>
+                <path d="M8 10V7a4 4 0 0 1 8 0v3"></path>
+              </svg>
+              <input id="password" name="password" type="password" autocomplete="current-password"
+                     placeholder="Enter your password" aria-describedby="password-error" required>
+              <button id="toggle-password" class="password-toggle" type="button"
+                      aria-label="Show password" aria-pressed="false">
+                <svg class="eye-open" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"></path>
+                  <circle cx="12" cy="12" r="2.5"></circle>
+                </svg>
+                <svg class="eye-closed" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="m3 3 18 18M10.6 6.15A10.2 10.2 0 0 1 12 6c6 0 9.5 6 9.5 6a16 16 0 0 1-2.1 2.75M6.2 6.2C3.8 7.8 2.5 12 2.5 12s3.5 6 9.5 6c1.2 0 2.3-.24 3.3-.63"></path>
+                </svg>
+              </button>
+            </div>
+            <p id="password-error" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <label class="remember-row">
+            <input id="remember" name="remember" type="checkbox">
+            <span class="custom-checkbox" aria-hidden="true">
+              <svg viewBox="0 0 14 14" fill="none"><path d="m3 7 2.5 2.5L11 4"></path></svg>
+            </span>
+            <span>Keep me signed in on this device</span>
+          </label>
+
+          <button id="sign-in-button" class="sign-in-button" type="submit">
+            <span class="button-label">Sign in</span>
+            <span class="button-spinner" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M14 7l5 5-5 5"></path>
+            </svg>
+          </button>
+
+          <div class="trial-access">
+            <button id="trial-button" class="trial-button" type="button">Trial</button>
+            <p class="trial-note">Explore FlareWebNet with Senior Engineer access.</p>
+          </div>
+
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <footer class="form-footer">
+          <span class="secure-indicator" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 7 3v5c0 4.5-2.8 8.2-7 10-4.2-1.8-7-5.5-7-10V6l7-3Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+          </span>
+          <span>Secure access to the FlareWebNet engineering workspace</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      const USERS_KEY = 'flarewebnet:demo-users:v1';
+      const SESSION_KEY = 'flarewebnet:demo-session:v1';
+      const TRIAL_EMAIL = 'trial@flarewebnet.demo';
+      const button = document.querySelector('#trial-button');
+      const status = document.querySelector('#form-status');
+
+      button?.addEventListener('click', () => {
+        let users = [];
+        try {
+          const stored = JSON.parse(localStorage.getItem(USERS_KEY) || '[]');
+          users = Array.isArray(stored) ? stored : [];
+        } catch {
+          users = [];
+        }
+
+        const existingIndex = users.findIndex(user => user.email === TRIAL_EMAIL);
+        const trialUser = {
+          email: TRIAL_EMAIL,
+          role: 'sr_engineer',
+          status: 'active',
+          passwordHash: null,
+          activationToken: null,
+          tokenExpiresAt: null,
+          temporaryKeyHash: null,
+          mustChangePassword: false,
+          expireDate: '2099-12-31',
+          createdAt: new Date().toISOString(),
+          trial: true
+        };
+
+        if (existingIndex >= 0) users[existingIndex] = { ...users[existingIndex], ...trialUser };
+        else users.unshift(trialUser);
+
+        localStorage.setItem(USERS_KEY, JSON.stringify(users));
+        localStorage.removeItem(SESSION_KEY);
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify({
+          email: TRIAL_EMAIL,
+          role: 'sr_engineer',
+          signedInAt: new Date().toISOString(),
+          trial: true
+        }));
+
+        if (status) {
+          status.textContent = 'Trial enabled — opening FlareWebNet with Senior Engineer access…';
+          status.className = 'form-status success';
+        }
+        button.disabled = true;
+
+        const requested = new URLSearchParams(location.search).get('next');
+        const target = requested && requested.startsWith('/') ? requested : './';
+        setTimeout(() => location.replace(target), 220);
+      });
+    })();
+  </script>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

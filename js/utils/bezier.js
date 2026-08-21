@@ -1,0 +1,1 @@
+export function cubicBezierPath(x1,y1,x2,y2){const dx=Math.max(30,Math.abs(x2-x1)/2);return`M ${x1} ${y1} C ${x1+dx} ${y1}, ${x2-dx} ${y2}, ${x2} ${y2}`}

@@ -1,0 +1,17 @@
+{
+  "default": "Sample-C1.json",
+  "samples": [
+    {
+      "name": "Sample-C1",
+      "file": "Sample-C1.json"
+    },
+    {
+      "name": "Sample-C2",
+      "file": "Sample-C2.json"
+    },
+    {
+      "name": "Sample3",
+      "file": "Sample3.json"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+export function createProjectModel(){return{projectId:null,projectName:'Untitled Flare Network',equipment:[],streams:[],metadata:{createdAt:new Date().toISOString()}}}

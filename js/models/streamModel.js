@@ -1,0 +1,1 @@
+export function createStream({id,fromEquipmentId,fromPortId,toEquipmentId,toPortId}){return{id,fromEquipmentId,fromPortId,toEquipmentId,toPortId}}
